@@ -3,13 +3,13 @@
 ## 1️⃣ 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술
 차시|섹션|날짜|강의 수강|정리
 :---:|:---:|:---:|:---:|:---:|
-1차시|섹션 0~8|5/4||https://github.com/NET-Spring-Study/cowboysj/wiki/1%EF%B8%8F%E2%83%A3-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%9E%85%EB%AC%B8|
+1차시|섹션 0~8|~5/4|O|https://github.com/NET-Spring-Study/cowboysj/wiki/1%EF%B8%8F%E2%83%A3-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%9E%85%EB%AC%B8|
 
 
 ## 2️⃣ 스프링 핵심 원리 - 기본편
 차시|섹션|날짜|강의 수강|정리
 :---:|:---:|:---:|:---:|:---:|
-2차시|섹션 0~3||||
+2차시|섹션 0~3|~5/6|O|https://github.com/NET-Spring-Study/cowboysj/wiki/1%EF%B8%8F%E2%83%A3-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%9E%85%EB%AC%B8|
 3차시|섹션 4~6||||
 4차시|섹션 7~10||||
 
